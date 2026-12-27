@@ -40,7 +40,7 @@ What the numbers say:
 
 - On the 4090, the autotuned Triton kernel matches or beats cuBLAS at four of five sizes and is 12% slower at M = 1.
 - On the H100, the hand-written Gluon kernel is 6-8% faster than cuBLAS at M = 1 and 16. At M = 128 and above, cuBLAS is ahead of every version.
-- Switching the Gluon kernel from `cp.async` + `mma.sync` to TMA + wgmma makes it 1.29-1.38x faster at M >= 128.
+- Switching the Gluon kernel from `cp.async` + `mma.sync` to TMA + wgmma makes it 1.26-1.38x faster at M >= 128.
 - The Gluon kernels match Triton's compiler at some sizes and trail it at others. They do not beat it.
 
 Full tables, roofline numbers, tuned configs and a paragraph on each version are in [RESULTS.md](RESULTS.md).
